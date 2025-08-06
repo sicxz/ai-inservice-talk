@@ -1,5 +1,6 @@
-# AI @ EWU: Interactive Presentation
 
+# AI @ EWU: Interactive Presentation // ai-inservice-talk
+A presentation created with chatGPT, Claude, Gemini, and Claude Code
 A fun, interactive slide presentation about AI adoption for university staff at Eastern Washington University.
 
 ## The Meta-Narrative
@@ -79,3 +80,5 @@ The presentation is designed to:
 **Total Duration**: Approximately 60 minutes of keynote content + panel setup
 
 **Go Eagles!** 🦅
+
+
